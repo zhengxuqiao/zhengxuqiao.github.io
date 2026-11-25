@@ -1,4 +1,4 @@
 {
-    "01.ssh": "tcp://29.tcp.vip.cpolar.cn:11529",
+    "01.ssh": "tcp://29.tcp.vip.cpolar.cn:12345",
     "02.website": "https://824933b.r10.vip.cpolar.cn"
 }
